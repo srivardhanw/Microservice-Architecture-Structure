@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "voQHV5bxnDQ=",
+  "success": true,
+  "projectFilePath": "E:\\.NET Core Microservices\\eCommerceSolution.UserService\\eCommerce.Infrastructure\\eCommerce.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\reddy\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
